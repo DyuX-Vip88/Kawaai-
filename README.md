@@ -28,7 +28,7 @@
 
 &gt; ꒰ა ♡ ꒱ *“𝒸𝓇ℯ𝒶𝓉𝒾𝓃𝑔 𝓈𝓌ℯℯ𝓉 𝓁𝒾𝓉𝓉𝓁ℯ 𝓉𝒽𝒾𝓃𝑔𝓈 𝒾𝓃 𝒶 𝓈ℴ𝒻𝓉 𝓅𝒶𝓈𝓉ℯ𝓁 𝓌ℴ𝓇𝓁𝒹...”* 🍰✨
 
-- 🍓 **𝓃𝒶𝓂ℯ / 𝓃𝒾𝒸𝓀𝓃𝒶𝓂ℯ:** Tên của bạn ở đây ♡
+- 🍓 **# 𝓚𝓪𝔀𝓪𝓪𝓲 - Meo Meo ฅ^•ﻌ•^ฅ:** Dyu~♡ ♡
 - 🐇 **𝓅𝓇ℴ𝓃ℴ𝓊𝓃𝓈:** she / her ‧₊˚
 - 🧁 **𝓁ℴ𝓋ℯ𝓈:** pastel pink, anime aesthetics, cute widgets, cozy coding &amp; sweet treats 🍡
 - 🎀 **𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎:** building dreamy projects &amp; collecting cute inspirations ₊˚⊹
